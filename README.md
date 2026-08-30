@@ -30,7 +30,7 @@ The workflow uses publicly available datasets:
 - Sentinel-2 surface reflectance (optional supporting comparison)
 - GLOBathy modeled bathymetry (`projects/sat-io/open-datasets/GLOBathy/GLOBathy_bathymetry`)
 
-Reservoir AOIs are supplied through a Google Earth Engine FeatureCollection. Users should replace the `AOI_ASSET` variable in the script with the path to their own reservoir AOI asset if the supplied AOI dataset is not accessible.
+The reservoir AOIs used in the study are provided in data/reservoir_aoi.geojson. Users should upload this file to their Google Earth Engine Assets and replace the AOI_ASSET variable in the script with the resulting asset ID.
 
 ## Running the Script
 
